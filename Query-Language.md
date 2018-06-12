@@ -19,6 +19,8 @@ servers:
     tags:
       - project1
 ```
+for a detailed overview of configuration: [[Configuration|Configuration]]
+
 ## query language:
 
 ### definition:
