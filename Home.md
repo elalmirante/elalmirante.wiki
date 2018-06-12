@@ -32,7 +32,9 @@ server|tags
 4|america,usa
 5|asia,japan
 
-now imagine, the european union pases a new regulation, you move fast to make that code change, however you only want to deploy to europe, and monitor for a while if everything is good then you deploy to the rest of your services, with elalmirante you would only have to do:
+after you also tag them with their country.
+
+Now imagine this scenario: the european union pases a new regulation, you move fast to make that code change to comply with the regulation, however you only want to deploy to europe and monitor for a bit, if everything is good then you deploy to the rest of your services, with elalmirante you would only have to do:
 
 $ `elalmirante deploy europe <version>`
 
