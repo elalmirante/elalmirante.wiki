@@ -21,7 +21,7 @@ servers:
 ```
 ## query language:
 
-### formal definition:
+### definition:
 ```
  SEPARATOR -> ,
  TAG -> [a-zA-z0-9]+
