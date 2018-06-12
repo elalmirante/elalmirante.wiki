@@ -11,7 +11,7 @@ each server has the following attributes:
 - tags: list of tags (name is automatically added to tags)  
 
 ### tag format
-should not include symbols `*` or `!`
+should not include symbols `*`, `!` or `,` as these are reserver for the [[query language|Query-Language]].
 
 ## Example:
 ```yaml
