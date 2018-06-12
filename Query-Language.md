@@ -1,4 +1,4 @@
-## configuration example (yaml based):
+## configuration example
 ```yaml
 servers:
   server-1:
