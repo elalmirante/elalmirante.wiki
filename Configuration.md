@@ -8,7 +8,10 @@ each server has the following attributes:
 - host: the url for the application.
 - provider: should we use `agent` or `webhook` to deploy?  (default is agent)
 - key (required): uri for provider (should contain auth)
-- tags: list of tags (name is automatically added to tags, should not include "!" in its name)  
+- tags: list of tags (name is automatically added to tags)  
+
+### tag format
+should not include symbols `*` or `!`
 
 ## Example:
 ```yaml
