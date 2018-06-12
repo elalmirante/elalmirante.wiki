@@ -1,1 +1,32 @@
-TODO!
+## Schema:
+### servers
+root element list of servers  
+
+### server
+each server has the following attributes:
+- "key" (required): name of the service (should be unique) 
+- provider: should we use `agent` or `webhook` to deploy?  (default is agent)
+- key (required): auth stuff for provider 
+- tags: list of tags (name is automatically added to tags)  
+
+## Example:
+```yaml
+servers:
+  server-1:
+    host: host1
+    provider: webhook
+    key: "user:passwd"
+    tags:
+      - project1
+
+  server-2:
+    host: host2
+    provider: agent
+    key: key2   
+    tags:
+      - project2
+
+  server-3:
+    host: host3
+    key: key3
+```
