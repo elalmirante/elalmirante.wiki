@@ -24,7 +24,7 @@ servers:
 ### definition:
 ```
  SEPARATOR -> ,
- TAG -> [a-zA-z0-9]+
+ TAG -> [a-zA-z0-9-]+
  EXP -> * | TAG | !TAG
  QUERY -> EXP | EXP,EXP 
 ```
