@@ -4,7 +4,7 @@ root element list of servers
 
 ### server
 each server has the following attributes:
-- "name" (its the yaml key, required): name of the service (should be unique, and match: [a-zA-Z0-9-]+) 
+- "name" (its the yaml key, required): name of the service (should be unique) 
 - host: the url for the application.
 - provider: should we use `agent` or `webhook` to deploy?  (default is agent)
 - key (required): uri for provider (should contain auth)
