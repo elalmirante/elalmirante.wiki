@@ -23,7 +23,7 @@ servers:
   server-1:
     host: host1
     provider: webhook
-    key: "user:passwd"
+    key: "user:passwd@host:port"
     tags:
       - project1
 
@@ -36,5 +36,5 @@ servers:
 
   server-3:
     host: host3
-    key: key3
+    key: "user3:password3@host:port"
 ```
