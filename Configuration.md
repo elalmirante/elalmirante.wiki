@@ -1,4 +1,7 @@
 ## Schema:
+### provider
+a global provider option
+
 ### servers
 root element list of servers  
 
@@ -6,7 +9,7 @@ root element list of servers
 each server has the following attributes:
 - "name" (its the yaml key, required): name of the service (should be unique) 
 - host: the url for the application.
-- provider: should we use `agent` or `webhook` to deploy?  (default is agent)
+- provider: a valid provider name, it will override global provider. check [[Providers|Providers]] for more info.
 - key (required): uri for provider (should contain auth)
 - tags: list of tags (name is automatically added to tags)  
 
