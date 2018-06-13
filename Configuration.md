@@ -1,6 +1,6 @@
 ## Schema:
 ### provider
-a global provider option
+a global provider option, check check [[Providers|Providers]] for options.
 
 ### servers
 root element list of servers  
@@ -9,7 +9,7 @@ root element list of servers
 each server has the following attributes:
 - "name" (its the yaml key, required): name of the service (should be unique) 
 - host: the url for the application.
-- provider: a valid provider name, it will override global provider. check [[Providers|Providers]] for more info.
+- provider: a valid provider name, it will override global provider. 
 - key (required): uri for provider (should contain auth)
 - tags: list of tags (name is automatically added to tags)  
 
