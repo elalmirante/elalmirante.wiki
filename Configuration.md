@@ -18,6 +18,7 @@ should not include symbols `*`, `!` or `,` as these are reserver for the [[query
 
 ## Example:
 ```yaml
+provider: webhook
 servers:
   server-1:
     host: host1
