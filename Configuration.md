@@ -1,5 +1,5 @@
 ## Schema:
-### provider
+### provider (optional, but would have to define provider on each server)
 a global provider option, check check [[Providers|Providers]] for options.
 
 ### servers
