@@ -1,5 +1,6 @@
 ## configuration example
 ```yaml
+provider: webhook
 servers:
   server-1:
     key:  key1
