@@ -2,19 +2,16 @@
 ```yaml
 servers:
   server-1:
-    host: host1
     key:  key1
     tags:
       - project1
 
   server-2:
-    host: host2
     key: key2
     tags:
       - project2
 
   server-3:
-    host: host3
     key: key
     tags:
       - project1
