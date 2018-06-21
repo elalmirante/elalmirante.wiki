@@ -7,13 +7,13 @@ root element list of servers
 
 ### server
 each server has the following attributes:
-- "name" (its the yaml key, required): name of the service (should be unique) 
+- "name" (its the yaml key, required): name of the server (should be unique) 
 - provider: a valid provider name, it will override global provider. 
 - key (required): uri for provider (should contain auth)
 - tags: list of tags (name is automatically added to tags)  
 
 ### tag format
-should not include symbols `*`, `!` or `,` as these are reserver for the [[query language|Query-Language]].
+should not include symbols `*`, `!` or `,` as these are reserved for the [[query language|Query-Language]].
 
 ## Example:
 ```yaml
