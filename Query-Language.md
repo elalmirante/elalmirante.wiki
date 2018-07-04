@@ -23,12 +23,19 @@ for a detailed overview of configuration: [[Configuration|Configuration]]
 
 ### definition:
 ```
- SEPARATOR -> ,
  ID -> [a-zA-z0-9-] (alphanumeric)
  TAG -> ID | ID+TAG
  EXP -> * | TAG | !TAG
  QUERY -> EXP | EXP,EXP 
+
+------------------------------
+Special Chars:
+, -> Separator
+! -> Negation
++ -> And
+* -> All
 ```
+
 
 ### explanation:
 its a coma based language, based on the tags.
