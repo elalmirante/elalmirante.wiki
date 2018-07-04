@@ -1,6 +1,6 @@
 ## configuration example
 ```yaml
-provider: webhook
+provider: agent
 servers:
   server-1:
     key:  key1
@@ -24,7 +24,8 @@ for a detailed overview of configuration: [[Configuration|Configuration]]
 ### definition:
 ```
  SEPARATOR -> ,
- TAG -> [a-zA-z0-9-]+
+ ID -> [a-zA-z0-9-] (alphanumeric)
+ TAG -> ID | ID+TAG
  EXP -> * | TAG | !TAG
  QUERY -> EXP | EXP,EXP 
 ```
@@ -32,6 +33,7 @@ for a detailed overview of configuration: [[Configuration|Configuration]]
 ### explanation:
 its a coma based language, based on the tags.
 you deploy based on tags, you can use ! to negate a tag and a special case for * to deploy everything.
+you can also use + as a logical "and", making valid queries such as "project+server" or "*,!project+server".
 when you parse the configuration each server gets automatilly asigned its name as tag.
 
 some examples:
