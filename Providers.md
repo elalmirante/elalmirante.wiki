@@ -1,7 +1,12 @@
 All provider name should be lowercase, below a list of providers and key configuration values:
 
-# agent
+# agent (WIP)
+- rpc based
+
+# agent-http
+- http based
 - key should be in format: `http://user:password@host:post`
 
 # webhook
+- http based
 - key should be in the format: `http://user:password@host:port`
