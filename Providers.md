@@ -1,7 +1,8 @@
 All provider name should be lowercase, below a list of providers and key configuration values:
 
-# agent (WIP)
-- rpc based
+# agent
+- grpc based
+- key format: `user:password@host:port`
 
 # agent-http
 - http based
