@@ -26,7 +26,7 @@ for a detailed overview of configuration: [[Configuration|Configuration]]
  ID -> [a-zA-z0-9-] (alphanumeric)
  TAG -> ID | ID+TAG
  EXP -> * | TAG | !TAG
- QUERY -> EXP | EXP,EXP 
+ QUERY -> EXP | EXP,QUERY  
 
 ------------------------------
 Special Chars:
